@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifibaseline"
+version = "1.0.0"
+description = "Record the radio environment once; on every later visit, see what is new or different — the first sign of an evil twin, an unregistered AP or a configuration change."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "baseline", "change-detection", "rogue-ap", "wireless"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WiFiBaseline"
+Issues = "https://github.com/BegdeBekir/WiFiBaseline/issues"
+
+[project.scripts]
+wifibaseline = "wifibaseline.cli:main"
+
+[tool.setuptools]
+packages = ["wifibaseline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
