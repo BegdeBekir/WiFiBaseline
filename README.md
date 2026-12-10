@@ -4,6 +4,10 @@
 
 **Record the radio environment once; on every later visit, see what is new or different — the first sign of an evil twin, an unregistered AP or a configuration change.**
 
+![WiFiBaseline — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 `--save` writes every access point heard (BSSID, SSID, channel, band, security, PMF, WPS, vendor, hidden) to a JSON
 file. `--baseline` compares a new capture against it:
 
